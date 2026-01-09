@@ -10,7 +10,7 @@
     "preview": "vite preview",
     "server": "nodemon Server/server.js",
     "start":"node Server/server.js"
-  },
+  },d
   "dependencies": {
     "bcrypt": "^6.0.0",
     "cors": "^2.8.5",
