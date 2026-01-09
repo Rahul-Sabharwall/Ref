@@ -8,7 +8,8 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "server": "nodemon Server/server.js"
+    "server": "nodemon Server/server.js",
+    "start":"node Server/server.js"
   },
   "dependencies": {
     "bcrypt": "^6.0.0",
